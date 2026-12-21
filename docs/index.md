@@ -27,13 +27,13 @@ hide:
 
     ---
 
-    De Cartografía y Catastro a Transporte y Movilidad, pasando por Villavesa, Navarra, SITNA, Pamplona. El índice lateral sigue la categoría que estás leyendo.
+    De Cartografía y Catastro a Transparencia y Gobierno Abierto, pasando por SITNA, catastro, megalitos y presupuestos. El índice lateral sigue la categoría que estás leyendo.
 
--   :material-magnify: **[Buscar un proyecto](https://geiserx.github.io/awesome-nafarroa/?q=Villavesa)**
+-   :material-magnify: **[Buscar un proyecto](https://geiserx.github.io/awesome-nafarroa/?q=SITNA)**
 
     ---
 
-    Pulsa `/` y escribe lo que necesitas: Villavesa, Navarra, SITNA, Pamplona. La búsqueda cubre el nombre y la descripción de todas las entradas.
+    Pulsa `/` y escribe lo que necesitas: SITNA, catastro, Navarra, Pamplona. La búsqueda cubre el nombre y la descripción de todas las entradas.
 
 -   :material-plus-box-outline: **[Proponer un proyecto](https://github.com/GeiserX/awesome-nafarroa/issues/new?template=anadir-proyecto.md)**
 
